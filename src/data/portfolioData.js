@@ -190,8 +190,9 @@ export const projects = [
     description:
       "CloudShare — A secure file sharing SaaS platform that enables users to upload, manage, and share files with enterprise-grade security. Features include public & private file sharing, JWT-based authentication & authorization, premium subscription plans with Razorpay integration, and a fully responsive modern UI.",
     techTags: [
-      "React.js",
+      "Java",
       "Spring Boot",
+      "React.js",
       "MySQL",
       "Tailwind CSS",
       "Spring Security",
